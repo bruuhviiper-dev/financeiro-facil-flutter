@@ -1,0 +1,77 @@
+name: financeiro_facil
+description: FinanceiroFácil — controle financeiro pessoal e calculadoras de investimento.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Localizações oficiais (pt_BR) para Material/Cupertino — TextField, DatePicker
+  flutter_localizations:
+    sdk: flutter
+
+  # Monetização
+  google_mobile_ads: ^5.1.0
+
+  # Gráficos
+  fl_chart: ^0.69.0
+
+  # Banco de dados local
+  sqflite: ^2.3.3
+  # Backend FFI para rodar o sqflite em desktop (Windows/Linux/macOS)
+  sqflite_common_ffi: ^2.3.3
+  path: ^1.9.0
+
+  # Configurações persistentes
+  shared_preferences: ^2.3.1
+
+  # Gerenciamento de estado
+  provider: ^6.1.2
+
+  # Formatação de moeda (R$) e datas
+  intl: ^0.20.2
+
+  # Notificações locais
+  flutter_local_notifications: ^18.0.0
+  timezone: ^0.9.4
+
+  # Conversor de câmbio (consumo de API)
+  http: ^1.2.0
+
+  # Foto de comprovante
+  image_picker: ^1.1.2
+
+  # Permissões em runtime (Android 13+)
+  permission_handler: ^11.3.1
+
+  # Compartilhar / exportar CSV
+  share_plus: ^10.0.0
+
+  # Caminhos de arquivos (backup/restore)
+  path_provider: ^2.1.4
+
+  # Versão do app (tela Sobre)
+  package_info_plus: ^8.0.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+
+# Geração dos ícones do app (rode: dart run flutter_launcher_icons)
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 23
+  adaptive_icon_background: "#1B7A4B"
+  adaptive_icon_foreground: "assets/icon/icon.png"
